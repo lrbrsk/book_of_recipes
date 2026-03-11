@@ -4,8 +4,8 @@ Some history
 
 ## Ingredients
 
-- Ingredient 1 
-- Ingredient 2
+- Egg yolks
+- Dijon mustard
 
 ## Instructions
 
